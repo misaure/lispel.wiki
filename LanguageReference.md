@@ -1,6 +1,10 @@
+Summary
+-------
+
 This document describes the core language implemented by the default interpreter implementation. When the first finalized version of Lispel is available, there should also be some extension packages ready for download. These extensions won't be described here, as they aren't part of the core language. The core language roughly resembles the Schame language as described in the R4RS. 
 
 Design Principles
+-----------------
 
 The general idea behind Lispel is to provide a Scheme interpreter which can easily be embedded into (already existing) C++ programs. But it is also possible (just like it is in any other scripting language) to use Lispel as a stand-alone interpreter with some user-supplied extensions.
 
@@ -17,12 +21,13 @@ In R4RS-Scheme map is the only function which can be used to apply a function to
 
 
 Language Reference
+------------------
 
 In this chapter you will find a quick reference of the Lispel functions provided by the core interpreter distribution. The functions are grouped into command subsets, each of which has to be explicitly added to each interpreter instance. This allows your applications some control over what functionality is available on the scripting language level. If you for example don't want to allow or simply don't need file accesses, then you can omit the call to the addPortCommands API function during the interpreter initialization sequence.
 Syntax
 [META: MISSING]
 
-Data Types
+### Data Types
 [META: most types are still MISSING]
 
 This section describes the various data types supported by Lispel. You should keep in mind that whenever the lexical form of data types is described that the scanner's behaviour can be changed by manipulating the character class table. The following descriptions always refers to the scanner's default behaviour as it is provided after calling the API function initLexerModule().
@@ -34,14 +39,14 @@ This are the default character classes the scanner uses to recognize tokens in L
  DECIMAL ::= [0-9]
  
 
-Booleans
+#### Booleans
 
 In contrast to Lisp and just like Scheme Lispel supports a boolean type. They are written as #t for true and #f for false. In boolean tests, all values except #f are regarded as true, #t mainly exists for clarity of notation. For example, all builtin predicates will return #t instead of some other arbitrary value to return true values.
 
  boolean ::= #t | #f
  
 
-Numbers
+#### Numbers
 
 Lispel recognizes integer and double values as supported by the underlying system (ie. the C++ compiler used to compile Lispel). It is not planned to support big integers (found in many lisp implementations), rationals or complex numbers. Integer number are simple a sequence of decimal digits, double values are a sequence of decimal digits, a dot and then again a sequence of digits. To make this more clear:
 
@@ -54,14 +59,14 @@ Numbers with a radix other than 10 can be read by prefixing them with one of the
 
     ??? 
 
-Keywords
+#### Keywords
 
 Keywords are similar to symbols in that they are identifiers which are used give things a name. The evaluator treats keywords specially as they always evaluate to themselves (so you don't have to quote them). This makes them quite handy in many situations, for example as keys for hash tables. Keywords tokens are (by default) sequences of characters introduced by a colon:
 
  keyword ::= ':'{ALPHA}+
  
 
-Core Commands
+### Core Commands
 
 The core commands are made available by calling the addCoreCommands API function for each Interpreter instance.
 Special forms
@@ -85,7 +90,7 @@ As the current implementation doesn't support macros, all special forms are impl
     (let <bindings> <expr1> ... <exprn>)
     (let* <bindings> <expr1> ... <exprn>)
 
-Basic Functions
+### Basic Functions
 
 Some of the functions described here might only be available after loading the file lispellib.scm into the interpreter.
 
@@ -110,7 +115,7 @@ Some of the functions described here might only be available after loading the f
     (memstat)
     (gc) 
 
-List Processing Commands
+### List Processing Commands
 
 The functions described in this section provide basic features for manipulating lists, the most important data structure in all Lisp dialects. [META: should cons and pair? be moved here?]
 
@@ -120,7 +125,7 @@ The functions described in this section provide basic features for manipulating 
     (set-car! <pair> <obj>)
     (set-cdr! <pair> <obj>) 
 
-Math Commands
+### Math Commands
 
 The math commands support the most common mathematical operations on integers (referred to as exact numbers) and doubles (referred to as inexact numbers). As an extension to Scheme, Lispel also supports arithmetic operations on vectors (of doubles). Numeric vectors are handled transparently as a datatype of their own to enable efficient computations.
 
@@ -138,7 +143,7 @@ The math commands support the most common mathematical operations on integers (r
     (< <m_op1> <m_op2>)
     (> <m_op1> <m_op2>) 
 
-Hashtable commands
+### Hashtable commands
 
     (make-hash)
     (hash-get <table> <key>)

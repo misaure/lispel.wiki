@@ -160,4 +160,5 @@ as a separate package from where you obtained the Lispel sources.
 Additionally, the directory samples/extension contains some simple extensions
 to the interpreter which can be used as a starting point for your own work.
 
+[Scheme from Scratch](http://peter.michaux.ca/articles/scheme-from-scratch-introduction) is a very nice step-by-step tutorial on bootstrapping a Scheme environment.
 Have fun!

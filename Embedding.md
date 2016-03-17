@@ -97,9 +97,7 @@ The return statement might need some more explanation. All values visible on the
 ```
 #include 
 #include "gensym.hh"
-
 ...
-
 Interpreter interp;
 interp.addBuiltin( "gensym", new GensymCommand());
 ```

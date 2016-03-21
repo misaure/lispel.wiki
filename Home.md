@@ -3,6 +3,7 @@
 * [[Interpreter]]
 * [[LanguageReference]]
 * [[Embedding]]
+* [[Architecture]]
 
 This is Lispel, a (very) small interpreter for a Lisp-like Extension Language.
 It is aimed at providing plugin scripting support for C++ applications.

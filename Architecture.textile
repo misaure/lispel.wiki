@@ -1,0 +1,6 @@
+h1. Architecture Documentation
+
+This will hopefully become a full-grown architecture description based on the arc42 standard.
+
+* [[01_introduction_and_goals]]
+

@@ -1,0 +1,39 @@
+h1. Acknowledgements and collaborations
+
+arc42 originally envisioned by "Dr. Peter Hruschka":http://b-agile.de and "Dr. Gernot Starke":http://gernotstarke.de.
+
+<dl>
+<dt>Sources</dt>
+<dd><p>We maintain arc42 in _asciidoc_ format at the moment, hosted in "GitHub under the aim42-Organisation":https://github.com/aim42/aim42.</p></dd>
+<dt>Issues</dt>
+<dd><p>We maintain a list of "open topics and bugs":https://github.com/arc42/arc42-template/issues.</p></dd>
+</dl>
+
+We are looking forward to your corrections and clarifications! Please fork the repository mentioned over this lines and send us a _pull request_!
+
+h2. Collaborators
+
+We are very thankful and acknowledge the support and help provided by all active and former collaborators, uncountable (anonymous) advisors, bug finders and users of this method.
+
+h3. Currently active
+
+* Gernot Starke
+* Stefan Zörner
+* Markus Schärtel
+* Ralf D. Müller
+* Peter Hruschka
+* Jürgen Krey
+
+h3. Former collaborators
+
+(in alphabetical order)
+
+* Anne Aloysius
+* Matthias Bohlen
+* Karl Eilebrecht
+* Manfred Ferken
+* Phillip Ghadir
+* Carsten Klein
+* Prof. Arne Koschel
+* Axel Scheithauer
+

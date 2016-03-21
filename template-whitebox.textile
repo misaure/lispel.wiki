@@ -1,0 +1,77 @@
+_BuildingBlockName_ Whitebox description
+
+<dl>
+<dt>Overview / structure</dt>
+<dd><p>_The following illustration shows the inner building blocks constituting &#95;BuildingBlockName_ and their interconnection.</p></dd>
+</dl>
+
+_&lt;paste Overview-Diagram here&gt;_
+
+<dl>
+<dt>Reasoning</dt>
+<dd><p>_Explain the reasoning behind this structure_</p></dd>
+<dt>Enclosed building blocks</dt>
+<dd><p>_(shortly) itemize the building blocks enclosed within &#95;BuildingBlockName_ with name and their purpose&#95;</p></dd>
+</dl>
+
+<table>
+<col width="20%" />
+<col width="80%" />
+<tbody>
+<tr class="odd">
+<td align="left">Building block 1
+</td>
+<td align="left">Description 1
+</td>
+</tr>
+<tr class="even">
+<td align="left">Link to Blackbox description
+</td>
+<td align="left">Building block 2
+</td>
+</tr>
+<tr class="odd">
+<td align="left"> Description 2
+</td>
+<td align="left">Link to Blackbox description
+</td>
+</tr>
+<tr class="even">
+<td align="left">Building block 3
+</td>
+<td align="left">Description 3
+</td>
+</tr>
+</tbody>
+</table>
+
+<dl>
+<dt>Interfaces</dt>
+<dd><p>_itemize the internal and external interfaces of &#95;BuildingBlockName_ with name and a (short) description&#95;</p></dd>
+</dl>
+
+<table>
+<col width="20%" />
+<col width="80%" />
+<tbody>
+<tr class="odd">
+<td align="left">Interface 1
+</td>
+<td align="left">Description 1
+</td>
+</tr>
+<tr class="even">
+<td align="left">Interface 2
+</td>
+<td align="left"> Description 2
+</td>
+</tr>
+<tr class="odd">
+<td align="left">Interface 3
+</td>
+<td align="left">Description 3
+</td>
+</tr>
+</tbody>
+</table>
+

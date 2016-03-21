@@ -1,0 +1,118 @@
+_BuildingBlockName_ Blackbox description
+
+*Purpose:* _describe here Purpose and Responsibilities of this building block_
+
+<table>
+<caption>Interfaces _BuildingBlockName_</caption>
+<col width="33%" />
+<col width="66%" />
+<tbody>
+<tr class="odd">
+<td align="left">Interface 1
+</td>
+<td align="left">Description 1
+</td>
+</tr>
+<tr class="even">
+<td align="left">Interface 2
+</td>
+<td align="left"> Description 2
+</td>
+</tr>
+<tr class="odd">
+<td align="left">Interface 3
+</td>
+<td align="left">Description 3
+</td>
+</tr>
+</tbody>
+</table>
+
+*Related Locations/Files:* _Point to a relevant starting point in source code, or name packages or modules of the most relevant classes to this building block_
+
+<table>
+<caption>Requirements fulfilled</caption>
+<col width="33%" />
+<col width="66%" />
+<tbody>
+<tr class="odd">
+<td align="left">Requirement 1
+</td>
+<td align="left">Remark 1
+</td>
+</tr>
+<tr class="even">
+<td align="left">Requirement 2
+</td>
+<td align="left"> Remark 2
+</td>
+</tr>
+<tr class="odd">
+<td align="left">Requirement 3
+</td>
+<td align="left">Remark 3
+</td>
+</tr>
+</tbody>
+</table>
+
+*Variability:* _describe hier how is this building block variable, flexible or configurable._
+
+<table>
+<caption>Open discussion topics</caption>
+<col width="33%" />
+<col width="66%" />
+<tbody>
+<tr class="odd">
+<td align="left">Topic 1
+</td>
+<td align="left">Remark 1
+</td>
+</tr>
+<tr class="even">
+<td align="left">Topic 2
+</td>
+<td align="left"> Remark 2
+</td>
+</tr>
+<tr class="odd">
+<td align="left">Topic 3
+</td>
+<td align="left">Remark 3
+</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<caption>Organisational</caption>
+<col width="33%" />
+<col width="66%" />
+<tbody>
+<tr class="odd">
+<td align="left">Version
+</td>
+<td align="left">Remark 1
+</td>
+</tr>
+<tr class="even">
+<td align="left">Author
+</td>
+<td align="left"> Remark 2
+</td>
+</tr>
+<tr class="odd">
+<td align="left">Revision date
+</td>
+<td align="left">Remark 3
+</td>
+</tr>
+<tr class="even">
+<td align="left">(...)
+</td>
+<td align="left">...
+</td>
+</tr>
+</tbody>
+</table>
+

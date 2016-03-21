@@ -1,0 +1,1259 @@
+h1. About arc42
+
+arc42, the Template for documentation of software and system architecture.
+
+By Dr. Gernot Starke, Dr. Peter Hruschka and contributors.
+
+Template Revision: 6.5 EN (asciidoc-basiert), Juni 2014
+
+© We acknowledge that this document uses material from the arc 42 architecture template, "$":http://www.arc42.de. Created by Dr. Peter Hruschka &amp; Dr. Gernot Starke. For additional contributors see "$":http://arc42.de/sonstiges/contributors.html
+
+<blockquote>
+
+*Note*
+
+This version of the template contains some help and explanations. It is used for familiarization with arc42 and the understanding of the concepts. For documentation of your own system you use better the _plain_ version.
+
+</blockquote>
+
+h1. Introduction and Goals
+
+The introduction to the architecture documentation should list the driving forces that software architects must consider in their decisions. This includes on the one hand the fulfillment of functional requirements of the stakeholders, on the other hand the fulfillment of or compliance with required constraints, always in consideration of the architecture goals.
+
+h2. Requirements Overview
+
+Short description of the functional requirements. Digest (or abstract) of the requirements documents. Reference to complete requirements documents (incl. version identification and location).
+
+*Contents.*
+
+A compact summary of the functional environment of the system. Answers the following questions (at least approximately):
+
+* What happens in the system's environment?
+* Why should the system exist?
+* Why is the system valuable or important?
+* Which problems does the system solve?
+
+*Motivation.*
+
+From the point of view of the end users a system is created or modified to improve execution of a business activity. This essential architecture driver must not be neglected even though the quality of an architecture is mostly judged by its level of fulfillment of non-functional requirements.
+
+*Form.*
+
+Short textual description, probably in tabular use-case format. The business context should in any case refer to the corresponding requirements documents.
+
+*Examples.*
+
+Short descriptions of the most important:
+
+* business processes
+* functional requirements
+* non-functional requirements and other constraints (the most important ones must be covered as architecture goals or are listed in the “Constraints” section), and/or
+* quantity structures
+* background information
+
+Here you can reuse parts of the requirements documents  -  but keep these excerpts short and balance readability against avoidance of redundancy.
+
+h2. Quality Goals
+
+*Contents.*
+
+The top three (max five) goals for the architecture and/or constraints whose fulfillment is of highest importance to the major stakeholders. Goals that define the architecture's quality could be:
+
+* availability
+* modifiability
+* performance
+* security
+* testability
+* usability
+
+*Motivation.*
+
+If you as an architect do not know how the quality of your work can be judged ...
+
+*Form.*
+
+Simple tabular representation, ordered by priorities
+
+*Background Information.*
+
+*NEVER* start developing an architecture if these goals have not been put into writing and have not been signed by the major stakeholders.
+
+<blockquote>
+
+*Warning*
+
+We have endured projects lacking defined quality goals much too often. We do not like to suffer, therefore we are by now highly convinced that the few hours spent on collecting quality goals are well invested. PH &amp; GS.
+
+</blockquote>
+
+*Sources.*
+
+The DIN/ISO 92000 Standard contains an extensive set of possible quality goals.Or use chapters 10  -  17 of the "VOLERE template":http://www.volere.co.uk as a starting point . PH
+
+h2. Stakeholders
+
+*Contents.*
+
+A list of the most important persons or organizations that are affected by can contribute to the architecture.
+
+*Motivation.*
+
+If you do not know the persons participating in or concerned with the project you may get nasty surprises later in the development process. Should your project manager maintain this list, make sure that all the people influencing the architecture are part of it.
+
+*Form.*
+
+Simple table with role names, person names, their knowledge as pertaining to architecture, their availability, etc. .Stakeholders
+
+<table>
+<col width="33%" />
+<col width="66%" />
+<thead>
+<tr class="header">
+<th align="left">Role/Name</th>
+<th align="left">Goal/Boundaries</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Expected Participation and Contribution
+</td>
+<td align="left">The name or role of a stakeholder
+</td>
+</tr>
+<tr class="even">
+<td align="left">Why will this stakeholder have an interest in the architecture?
+</td>
+<td align="left">what do you expect as a contribution
+</td>
+</tr>
+</tbody>
+</table>
+
+h1. Architecture Constraints
+
+*Contents.*
+
+Any requirement that constrains software architects in their freedom of design decisions or the development process.
+
+*Motivation.*
+
+Architects should know exactly where they are free in their design decisions and where they must adhere to constraints. Constraints must always be dealt with; they may be negotiable, though.
+
+*Form.*
+
+Informal lists, structured by the sub-sections of this section.
+
+*Examples.*
+
+see subsections
+
+*Background information.*
+
+In the optimal case constraints are defined by requirements. In any case, at least the architects must be aware of constraints. The influence of constraints is described by [Hofmeister et al] (Software Architecture, A Practical Guide, Addison Wesley 1999) using the term “global analysis”.
+
+h2. Technical Constraints
+
+*Contents.*
+
+List all technical constraints in this section. This category covers hard- and software infrastructure, applied technologies (operating systems, middleware, databases, programming languages, ...).
+
+<table>
+<caption>List of Technical Constraints</caption>
+<col width="20%" />
+<col width="80%" />
+<thead>
+<tr class="header">
+<th align="left">Technical Constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">_Hardware Constraints_
+</td>
+</tr>
+<tr class="even">
+<td align="left">C1
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C2
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">C3
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">_Software Constraints_
+</td>
+</tr>
+<tr class="even">
+<td align="left">C4
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C5
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">C6
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">_Operating System Constraints_
+</td>
+</tr>
+<tr class="even">
+<td align="left">C7
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C8
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">C9
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">_Programming Constraints_
+</td>
+</tr>
+<tr class="even">
+<td align="left">C10
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C11
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">C12
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+</tbody>
+</table>
+
+h2. Organizational Constraints
+
+*Contents.*
+
+Enter all organizational, structural, and resource-related constraints. This category also covers standards and legal constraints that you must comply with.
+
+<table>
+<caption>List of Organizational Constraints</caption>
+<col width="20%" />
+<col width="80%" />
+<thead>
+<tr class="header">
+<th align="left">Organizational Constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">_Organization and Structure_
+</td>
+</tr>
+<tr class="even">
+<td align="left">C1
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C2
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">_Resources (Budget, Time, Personnel)_
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C3
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">C4
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">_Organizational Standards_
+</td>
+</tr>
+<tr class="even">
+<td align="left">C5
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C6
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">_Legal Factors_
+</td>
+</tr>
+<tr class="odd">
+<td align="left">C7
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+<tr class="even">
+<td align="left">C8
+</td>
+<td align="left">insert description here
+</td>
+</tr>
+</tbody>
+</table>
+
+h2. Conventions
+
+*Contents.*
+
+List all conventions that are relevant for the development of your software architecture.
+
+*Form.*
+
+Either insert the conventions directly in this document or refer to other documents.
+
+* Coding guidelines
+* Documentation guidelines
+* Guidelines for version and configuration management
+* Naming conventions
+
+h1. System Scope and Context
+
+*Contents.*
+
+The context view defines the boundaries of the system under development to distinguish it from neighboring systems. It thereby identifies the system's relevant external interfaces. Make sure that the interfaces are specified with all their relevant aspects (what is communicated, in which format is it communicated, what is the transport medium, ...), even though some popular diagrams (such as the UML use case diagram) represent only a few aspects of the interface.
+
+*Motivation.*
+
+The interfaces to neighboring systems are among most critical and risky aspects of a project. Ensure early on that you have understood them in their entirety.
+
+* Various context diagram (see below)
+* Lists of neighboring systems and their interfaces.
+
+h2. Business Context
+
+*Contents.*
+
+Identify *all*[^all&#95;neighboring&#95;systems] neighboring systems and specify all logical business data that is exchanged with the system under development. Add data formats and communication protocols with neighboring systems and the general environment if these are not specified in detail with the relevant components.
+
+[^all&#95;neighboring&#95;systems]: We often tend to a pragmatic approach  -  but here we *insist* on a list of all (a-l-l) neighboring systems. Too many projects have failed because they were not aware of their neighbors. :-(
+
+*Motivation.*
+
+Understanding the information exchange with neighboring systems (i.e. all input flows and all output flows).
+
+*Form.*
+
+Logical context diagram. In UML this can be simulated e.g. by class diagrams, use case diagrams, communications diagrams  -  i.e. all diagrams that represent the system as a black box and explain its interfaces to neighboring systems (in varying degrees of detail). If there are many neighboring systems you can substitute the context diagram with a table, including all the neighboring systems, their inputs and their outputs.
+
+h2. Technical Context
+
+*Contents.*
+
+Specification of the communication channels linking your system to neighboring systems and the environment.
+
+*Motivation.*
+
+Understanding of the media used for information exchange with neighboring systems, and the environment.
+
+*Form.*
+
+E.g. UML deployment diagram describing channels to neighboring systems, together with a mapping table of logical input and output flows of the logical context diagram (3.1) to the channels.
+
+h2. External Interfaces
+
+For many building blocks you can describe its interfaces directly in the black box template of the building block. For complex interfaces  -  and external interfaces are normally very complex  -  it is worth while to describe them in separate sections. Use the following interface template to guide you towards many questions that might be relevant for the interface.
+
+==== Interface Template
+
+<table>
+<caption>Interface Template</caption>
+<col width="100%" />
+<tbody>
+</tbody>
+</table>
+
+===== Business Context of the Interface
+
+===== Business Processes
+
+&lt;Diagram or desciption of business processes relevant for this interface&gt;
+
+===== Interface Data
+
+&lt;Description of interface data&gt;
+
+* Technical Context
+* Form of interaction
+
+=====  Requirements for the Interface
+
+* ...
+
+=====  Security Aspects
+
+* ...
+
+=====  Quantities
+
+* Runtime
+* Throughput/Volume
+* Availability
+* Logging
+* Archiving
+
+=====  Participating Resources
+
+* ...
+
+=====  Syntax: Data and Formats
+
+* Data Formats
+* Validity &amp; Plausibility Rules
+* Encoding, Character Sets
+* Configuration data
+
+=====  Syntax: Methods/Functions
+
+* Check data
+
+=====  Interface Process
+
+* Logical and technical processes
+
+===== Semantics
+
+* Side effects, consequences
+
+===== Technical Infrastructure
+
+* Technical protocols
+
+===== Error and Exception Handling
+
+* ...
+
+===== Constraints and Assumptions
+
+* Access Rights
+* Temporal constraints
+* Parallel Access
+* Preconditions for using the interface
+
+===== Operating the Interface
+
+* ...
+
+===== Meta Information for the Interface
+
+* Person in charge
+* Costs of using the interface
+* Organizational Issues
+* Versioning
+
+===== Examples of Using the Interface
+
+* Sample data
+* Sample flows and interactions
+* Programming Examples
+
+==== External Interface 2 &lt;insert interface template&gt;
+
+==== External Interface 3 &lt;insert interface template&gt;
+
+==== ...
+
+==== External Interface n &lt;insert interface template&gt;
+
+h1. Solution Strategy
+
+*Contents.*
+
+A short summary and explanation of the fundamental solution ideas and strategies.
+
+*Motivation.*
+
+An architecture is often based upon some key solution ideas or strategies. These ideas should be familiar to everyone involved into the architecture.
+
+*Form.*
+
+Diagrams and / or text, as appropriate. Keep it short, i.e. 1 or 2 pages at most!
+
+h1. Building Block View
+
+*Contents.*
+
+Static decomposition of the system into building blocks (modules, components, subsystems, subsidiary systems, classes, interfaces, packages, libraries, frameworks, layers, partitions, tiers, functions, macros, operations, data structures, ...) and the relationships thereof.
+
+*Motivation.*
+
+This is the most important view, that must be part of each architecture documentation. In building construction this would be the floor plan.
+
+*Form.*
+
+The building block view is a hierarchical collection of black box and white box descriptions as shown in the following diagram:
+
+!images/05_building_blocks.png(Bulding blocks overview)!
+
+*Level 1* contains the white box description of the overall system (system under development/SUD) made up of black box descriptions of the system's building blocks.
+
+*Level 2* zooms into the building blocks of Level 1 and is thus made up of the white box descriptions of all building blocks of Level 1 together with the black box descriptions of the building blocks of Level 2.
+
+*Level 3* zooms into the building blocks of Level 2, etc.
+
+The section is structured as follows:
+
+*White Box Template.*
+
+Contains multiple building blocks with corresponding black box descriptions. One or more black box templates: Each building block appearing in the white box template should be described as follows:
+
+* Purpose / Responsibility:
+* Interface(s):
+* Implemented requirements:
+* Variability:
+* Performance attributes:
+* Repository / Files:
+* Other administrative information: Author, Version, Date, Revision History
+* Open issues:
+
+h2. Level 1
+
+Here you describe the white box view of level 1 according to the white box template. The structure is given below.
+
+The overview diagram describes the inner structure of the overall system in terms of building blocks 1  -  n, as well as their relationships and interdependencies.
+
+It is also useful to list the most important reasons that led to this structure, esp. as relevant to the interdependencies / relationships among the building blocks at this level.
+
+You should also mention rejected alternatives incl. reasons for their rejection.
+
+The following diagram shows the main building blocks of the system and their interdependencies:
+
+&lt;insert overview diagram here&gt;
+
+Comments regarding structure and interdependencies at Level 1:
+
+h3. Building Block Name 1 (Black Box Description)
+
+Structure according to black box template:
+
+* Purpose / Responsibility:
+* Interface(s):
+* Implemented requirements:
+* Variability:
+* Performance attributes:
+* Repository / Files:
+* Other administrative information: Author, Version, Date, Revision History
+* Open issues:
+
+&lt;insert the building block's black box template here&gt;
+
+h3. Building Block Name 2 (Black Box Description)
+
+&lt;insert the building block's black box template here&gt;
+
+h3. ...
+
+&lt;insert the building block's black box template here&gt;
+
+h3. Building Block Name n (Black Box Description)
+
+&lt;insert the building block's black box template here&gt;
+
+h3. Open Issues
+
+h2. Level 2
+
+Describe all building blocks comprising level 1 as a series of white box templates. The structure is given below for three building blocks and should be duplicated as needed.
+
+h3. Building Block Name 1 (White Box Description)
+
+Shows the inner workings of the building block in form of a diagrams with local building blocks 1  -  n, as well as their relationships and interdependencies.
+
+It is also useful to list the most important reasons that led to this structure, esp. as relevant to the interdependencies / relationships among the building blocks at this level.
+
+You should also mention rejected alternatives incl. reasons for their rejection.
+
+&lt;insert diagram of building block 1 here&gt;
+
+h4. Building Block Name 1.1 (Black Box Description)
+
+Structure according to black box template:
+
+* Purpose / Responsibility:
+* Interface(s):
+* Implemented requirements:
+* Variability:
+* Performance attributes:
+* Repository / Files:
+* Other administrative information: Author, Version, Date, Revision History
+* Open issues:
+
+h4. Building Block Name 1.2 (Black Box Description)
+
+Structure according to black box template
+
+h4. ...
+
+h4. Building Block Name 1.n (Black Box Description)
+
+Structure according to black box template
+
+h4. Description of Relationships
+
+h4. Open Issues
+
+h3. Building Block Name 2 (White Box Description)
+
+...
+
+&lt;insert diagram of building block 2 here&gt;
+
+h4. Building Block Name 2.1 (Black Box Description)
+
+Structure according to black box template
+
+h4. Building Block Name 2.2 (Black Box Description)
+
+Structure according to black box template
+
+h4. ...
+
+h4. Building Block Name 2.n (Black Box Description)
+
+Structure according to black box template
+
+h4. Description of Relationships
+
+h4. Open Issues
+
+h3. Building Block Name 3 (White Box Description)
+
+...
+
+&lt;insert diagram of building block 3 here&gt;
+
+h4. Building Block Name 3.1 (Black Box Description)
+
+Structure according to black box template
+
+h4. Building Block Name 3.2 (Black Box Description)
+
+Structure according to black box template
+
+h4. ...
+
+h4. Building Block Name 3.n (Black Box Description)
+
+Structure according to black box template
+
+h4. Description of Relationships
+
+h4. Open Issues
+
+h2. Level 3
+
+Describe all building blocks comprising level 2 as a series of white box templates. The structure is identical to the structure of level 2. Duplicate the corresponding sub-sections as needed. Simply use this section structure for any additional levels you would like to describe.
+
+h1. Runtime View
+
+*Contents.*
+
+alternative terms:
+
+* Dynamic view
+* Process view
+* Workflow view
+
+This view describes the behavior and interaction of the system's building blocks as runtime elements (processes, tasks, activities, threads, ...).
+
+Select interesting runtime scenarios such as:
+
+* How are the most important use cases executed by the architectural building blocks?
+* Which instances of architectural building blocks are created at runtime and how are they started, controlled, and stopped.
+* How do the system's components co-operate with external and pre-existing components?
+* How is the system started (covering e.g. required start scripts, dependencies on external systems, databases, communications systems, etc.)?
+
+<blockquote>
+
+*Note*
+
+The main criterion for the choice of possible scenarios (sequences, workflows) is their *architectural relevancy*. It is *not* important to describe a large number of scenarios. You should rather document a representative selection.
+
+</blockquote>
+
+Candidates are:
+
+# The top 3  -  5 use cases
+# System startup
+# The system's behavior on its most important external interfaces
+# The system's behavior in the most important error situations
+
+*Motivation.*
+
+Especially for object-oriented architectures it is not sufficient to specify the building blocks with their interfaces, but also how instances of building blocks interact during runtime.
+
+*Form.*
+
+Document the chosen scenarios using UML sequence, activity or communications diagrams. Enumerated lists are sometimes feasible.
+
+Using object diagrams you can depict snapshots of existing runtime objects as well as instantiated relationships. The UML allows to distinguish between active and passive objects.
+
+h2. Runtime Scenario 1
+
+* Runtime diagram (or other adequate description of scenario!)
+* Description of the notable aspects of the interactions between the building block instances depicted in this diagram.
+
+h2. Runtime Scenario 2
+
+* Runtime diagram (or other adequate description of scenario!)
+* Description of the notable aspects of the interactions between the building block instances depicted in this diagram.
+
+h2. ...
+
+some more
+
+h2. Runtime Scenario n
+
+* Runtime diagram (or other adequate description of scenario!)
+* Description of the notable aspects of the interactions between the building block instances depicted in this diagram.
+
+h1. Deployment View
+
+*Contents.*
+
+This view describes the environment within which the system is executed. It describes the geographic distribution of the system or the structure of the hardware components that execute the software. It documents workstations, processors, network topologies and channels, as well as other elements of the physical system environment. The deployment view shows the system from the operator's point of view. Please explain how the systems' building blocks are aggregated or packaged into deployment artifacts or deployment units.
+
+*Motivation.*
+
+Software is not much use without hardware. The minimum that is needed by you as a software architect is sufficient detail of the underlying (hardware) deployment so that you can assign each software building block that is relevant for the system's operations to some hardware element. (This also holds for any COTS that is a prerequisite for the operations of the overall system.) These models should enable the operator to properly install the software.
+
+*Form.*
+
+The UML provides deployment diagrams for describing this view. Use these  -  possibly in a nested manner if necessary. (The top level deployment diagram should already be part of your context view, showing your infrastructure as a single black box (cf. chapter 3.2). Here you are zooming into this black box with additional deployment diagrams.) Diagrams by your hardware-oriented colleagues who describe processors and channels are also usable. You should abstract these to aspects relevant for software deployment.
+
+h2. Infrastructure Level 1
+
+h3. Deployment Diagram Level 1
+
+* Shows the deployment of the overall system to 1  -  n processors or sites as well as the physical connections among these elements.
+* Lists the most important reasons that led to this deployment structure, i.e. the specific selection of nodes and channels.
+* Should also mention rejected alternatives incl. reasons for their rejection.
+
+h3. Processor 1
+
+&lt;insert node template here&gt;
+
+*Node Template:*
+
+* Description
+* Deployed software building blocks
+* Quality attributes (performance, constraints, ...)
+* Other administrative information
+* Open issues
+
+h3. Processor 2
+
+&lt;insert node template here&gt;
+
+h3. ...
+
+h3. Processor n
+
+&lt;insert node template here&gt;
+
+h3. Channel 1
+
+*Contents.*
+
+Specification of the channel's attributes, as relevant for software architecture.
+
+*Motivation.*
+
+Specify at least those attributes of the communications channels that you need for proving fulfillment of non-functional requirements such as maximal throughput, probability for faults, etc.
+
+*Form.*
+
+Often you will refer to a standard (e.g. CAN-Bus, 10Mbit Ethernet, IEEE 1394, ...).
+
+If you need more information use a structure similar to the node template (especially to document quality aspects of channels like throughput, error rates, ...)
+
+h3. Channel 2
+
+h3. ...
+
+h3. Channel m
+
+h2. Infrastructure Level 2
+
+*Contents.*
+
+Additional deployment diagrams with similar structure as above, refining each node of infrastructure level 1 that needs more details to map the software blocks.
+
+*Motivation.*
+
+To describe additional details of the infrastructure, as needed by software deployment.
+
+h1. Concepts
+
+*Contents.*
+
+The following chapters cover examples of frequent cross-cutting concerns (a.k.a. aspects in some programming languages) Fill in these chapters if there is *NO* building block that covers this aspect. If some of the concepts are not relevant for your project mention this fact instead of removing the section.
+
+*Motivation.*
+
+Some concept cannot be “factored” into a separate building block of the architecture (e.g. the topic “security”). This section of the template is the location where you can describe all decision for such a cross cutting topic in one central place. Nevertheless, you have to make sure that all your building blocks conform to such decisions.
+
+*Form.*
+
+The form can be varied. Some concepts are plain natural language text with a freely chosen structure, some others may include models/scenarios using notations that are also applied in architecture views.
+
+h2. Domain Models
+
+*Contents.*
+
+Business (or logical) models, domain models - they all describe subject-specific, business aspects, without relation to technology. Often these structures or concepts are re-used at many places within an architecture, especially within chapter [Building Block View]...
+
+*Motivation.*
+
+Often parts of these models reappear in the building block view, but in order to „keep them clean from technnology“ they can be captured as a concept.
+
+*Form.*
+
+Usually either ER-Models (Entity-Relationship Models) or UML class diagrams (mainly containing entity classes) are used to document domain models.
+
+h2. Recurring or Generic Structures and Patterns
+
+*Motivation.*
+
+Sometimes a hierarchical decomposition of building blocks is insufficient for giving an overview of detailed interdependencies between individual building blocks. The following sections are intended to describe generic or specific dependencies among any set of building blocks  -  possibly even across different levels. We call a dependency *generic* if it appears more than once in the architecture, and &#42;specific&#42;if it is unique.
+
+*Form.*
+
+Use building block models (class diagrams, package diagrams, component diagrams, etc.) and related descriptions in the same way as in the hierarchical decomposition. Often it is practical to support understandability by adding specific runtime views to explain these recurring structures.
+
+h3. Recurring or Generic Structure 1
+
+&lt;insert diagram and descriptions here&gt;
+
+h3. Recurring or Generic Structure 2
+
+&lt;insert diagram and descriptions here&gt;
+
+h2. Persistency
+
+Persistency means moving data from (volatile) memory to a durable storage medium (and back).
+
+Some of the data that a software system is processing must be written to and read from persistent storage media.
+
+* Volatile storage media (main memory or cache) are not designed for permanent storage. Data is lost if the hardware is switched off.
+* The amount of data processed by commercial software systems normally exceeds the capacity of main memory.
+* Hard disks, optical media and tapes often contain large amounts of existing business data that represent a significant investment.
+
+Persistency is a technical issue that normally does not appear as part of the actual business functionality. An architect must deal with this issue nevertheless because most software systems require efficient access to persistently stored data. This is relevant for essentially all commercial and most technical systems; embedded systems on the other hand often differ in their data management requirements.
+
+h2. User Interface
+
+Software systems that are used interactively by (human) users require a user interface. These can be graphical, textual, or voice user interfaces.
+
+h2. Ergonomics
+
+Ergonomics of software systems deals with the improvement (optimization) of their usability with respect to objective and subjective factors. Key ergonomic factors are user interface, reactivity (subjective performance) as well as availability and robustness of the system.
+
+h2. Flow of Control
+
+Flow of control for software systems is related to visible flows (on the - graphical - user interface) as well as the flow of background activities. Therefore this section should cover control of the user interface as well as control of workflows.
+
+h2. Transaction Processing
+
+A transaction is a sets of operations or activities that must be processed either in its entirety or not at all. The term is especially relevant in the database area with the important notion of ACID-transactions (atomic, consistent, isolated, durable).
+
+h2. Session Handling
+
+A session identifies an active connection between a client and a server. The session state must be preserved, which is esp. important if stateless protocols such as HTTP are used for communications. Session handling is a critical challenge esp. for intra- and internet-systems and can strongly influence the performance of a system.
+
+h2. Security
+
+The security of software systems deals with mechanisms that ensure data confidentiality, integrity, and availability.
+
+Typical issues are:
+
+* How can data be protected during transport (e.g. via open networks such as the internet)?
+* How can communicating entities ensure mutual trust?
+* How can communicating entities identify each other and be protected against faked identities?
+* How can communicating entities prove data provenience or certify validity of data?
+
+The topic of IT-security often touches upon legal aspects, sometimes even international law.
+
+h2. Safety
+
+The safety of software systems deals with mechanisms that ensure that human life or our environment is not endangered. Describe your concept here: identify those parts of the system that might endanger life and describe mechanism to ensure proper safety.
+
+h2. Communications and Integration
+
+*Communication*: Exchange of data between system components. Covers communications within one process or address space, between different processes (inter-process communication  -  IPC), and between different systems.
+
+*Integration*: Combination of existing systems in a new context. Also known as: (Legacy) Wrapper, Gateway, Enterprise Application Integration (EAI).
+
+h2. Distribution
+
+*Distribution*: Design of software systems whose parts are executed on different  -  physically separated  -  hardware systems.
+
+Distribution covers issues such as calling methods on remote systems (remote procedure call  -  RPC or remote method invocation  -  RMI), the transfer of data or documents among distributed parties, the choice of optimal modes of interaction or communications patterns (such as synchronous / asynchronous, publish-subscribe, peer-to-peer).
+
+h2. Plausibility and Validity Checks
+
+How and where do you check plausibility and validity of (input) data, esp. user inputs?
+
+h2. Exception/Error Handling
+
+How are exceptions and errors handled systematically and consistently?
+
+How can the system reach a consistent state after an error? Is this done automatically or is manual interaction required?
+
+This aspect is also related to logging and tracing,
+
+Which kind of exceptions and errors are handled by the system? Which kinds of errors are forwarded to which external interface and which are handled fully internally?
+
+How do you use the exception handling mechanisms of your programming language? Do you use checked or unchecked exceptions?
+
+h2. System Management and Administration
+
+Larger software systems are often executed in controlled environments (data centers) under oversight of operators or administrators. These stakeholders require specific information on the applications' states during runtime as well as special means of control and configuration.
+
+h2. Logging, Tracing
+
+There are two ways of documenting an application's status during runtime: *Logging* and *Tracing*. In both cases the application is extended with function or method calls that write state information, but there is a difference in their usage:
+
+* Logging can cover business or technical aspects or any combination of both.
+* Business logs are normally prepared for end users, administrators or operators. They contain information on the business processes that are executed by the application. This kind of logging may also be related to auditing.
+* Technical logs contain information for operators or developers. These are used for error detection and system optimization.
+* Tracing is intended to provide debugging information for developers or support personnel. It is primarily used for error detection and analysis.
+
+h2. Business Rules
+
+How do you deal with business logic and business rules? Is business logic implemented in the corresponding business classes or is it handled in a central component? Do you use a rule engine for the interpretation of business rules (production system, forward-/backward-chaining)?
+
+h2. Configurability
+
+The flexibility of a software system is influenced by its configurability, i.e. the possibility to make certain decisions about usage of the system at a late point in time.
+
+Configurability can occur at the following events:
+
+* During development: For example server, file, or directory names could be stored directly in the code (“hard-coded”).
+* During deployment or installation: Configuration information for a specific installation (such as the installation path) can be given.
+* At system startup: Information can be read dynamically before or during system startup.
+* During application execution: Configuration information is queried or read during runtime.
+
+h2. Parallelization and Threading
+
+Applications can be executed in parallel processes or threads. This creates a need for synchronization points. The theory of parallel processing serves as a foundation for this aspect. The architecture and implementation of parallel systems needs to consider many technical details such as address spaces, applied mechanisms for synchronization  -  guards, semaphores, etc.  -  processes and threads, parallelism in the operating system, parallelism in virtual machines. etc.
+
+h2. Internationalization
+
+This section covers support for usage of the system in different countries, i.e. adjusting the system to country specific attributes. Internationalization (often abbreviated as “i18n” where “18” refers to the eighteen characters between the I and the n) covers translation of text, usage of character encodings, display of fonts, writing of numbers and dates, and other (external) aspects.
+
+h2. Migration
+
+In many cases a new software system is intended to replace an existing legacy system. As an architect you should not only consider your shiny new architecture but also all organizational and technical aspects that must be considered for the introduction or migration of the architecture.
+
+* Concept, process, or tools for data transfer and initial data creation.
+* Concept for system introduction or temporary parallel operations of legacy system and new system.
+
+Is it necessary to migrate existing data? How do you execute any needed syntactic or semantic transformations?
+
+h2. Testability
+
+Support for simple (and if possible automated) tests. This aspect is the basis for the important implementation pattern of “continuous integration”. Projects should support at least daily build-and-test cycles. Important keywords for this aspect are unit tests and mock objects.
+
+h2. Scaling, Clustering
+
+How can your system grow in a way that can cope with more load or a larger number of users and still keep up performance and throughput.
+
+h2. High Availability
+
+How can you achieve high availability of your system? Do you use redundancy of major parts? Or do you distribute your system to different processors or locations. Are you running standby- systems?
+
+h2. Code Generation
+
+How and where do you use code generators to create parts of the system from models or domain specific languages (DSL's)?
+
+h2. Build-Management
+
+How is the overall system created from is (source code) building blocks? Which repositories contain source code, where are configuration files, test cases, test data and build scripts (make, ant, maven) stored?
+
+h1. Design Decisions
+
+*Contents.*
+
+Document all important design decisions and their reasons!
+
+*Motivation.*
+
+It is advantageous if all important design decisions can be found in one place. It is up to you to decide if a decision should be documented here or rather locally (e.g. in the white box descriptions of building blocks). In any case avoid redundancies.
+
+*Form.*
+
+Informal list, if possible ordered by the decisions' importance for the reader. Use the following template to structure your decisions.
+
+h2. Decision Topic Template
+
+* What exactly is the challenge?
+* Why is it relevant for the architecture?
+* What consequences does the decision have?
+
+* Which constraints do you have to keep in mind?
+* What factors influence the decision?
+
+* Which assumption have you made?
+* How can you check those assumptions?
+* Which risks are you facing?
+
+* Which alternative options did you consider?
+* How do you judge each one?
+* Which alternatives are you excluding deliberately?
+
+* Who (if not you) has decided?
+* How has the decision been justified?
+* When did you decide?
+
+h2. Decision Topic 1
+
++
+
+h2. Decision Topic 2
+
++
+
+h2. Decision Topic 3
+
++
+
+h2. ...
+
++
+
+h1. Quality Scenarios
+
+This chapter summarizes all you (or other stakeholders) might need to systematically evaluate the architecture against the quality requirements.
+
+It contains:
+
+* Quality Tree (sometimes called utility tree), an overview of the quality requirements
+* Evaluation or quality scenarios - detailed descriptions of the quality requirements or goals.
+
+h2. Quality Tree
+
+*Content.*
+
+The quality tree (as defined in ATAM  -  Architecture Tradeoff Analysis Method) with quality/evaluation scenarios as leafs.
+
+*Motivation.*
+
+When you want to evaluate the quality (especially risks to certain quality attributes) with methods like ATAM, you need to systematically refine your quality goals (from chapter 1.2). The quality tree shows the top-down refinement of the stakeholder-specific notion of quality.
+
+*Form.*
+
+We personally prefer mind maps to a pure tree-like structure, as mind maps allow arbitrary cross-references between scenarios, attributes and intermediate nodes. Often it is difficult to assign scenarios to single quality attributes, as the scenario refers to several qualities at once. Simply draw references from such scenarios to all affected nodes!
+
+h2. Evaluation Scenarios
+
+*Contents.*
+
+Scenarios describe a system's reaction to a stimulus in a certain situation. They thus characterize the interaction between stakeholders and the system. Scenarios operationalize quality criteria and turn them into measurable quantities.
+
+Two scenarios are relevant for most software architects:
+
+* Usage scenarios (also called application scenarios or use case scenarios) the system's runtime reaction to a certain stimulus. This also includes scenarios that describe the system's efficiency or performance. Example: The system reacts to a user's request within one second.
+* Change scenarios describe a modification of the system or of its immediate environment. Example: Additional functionality is implemented or requirements for a quality attribute change.
+
+If you design safety critical systems a third type of scenarios is important for you:
+
+* Boundary or stress scenarios describe how the system reacts to exceptional conditions. Examples: How does the system react to a complete power outage, a serious hardware failure, etc.
+
+!images/10_stimulus.png(Schematic depiction of scenarios)!
+
+Scenarios comprise the following major parts (according to [Starke05], original structure from [Bass+03]):
+
+* Stimulus: Describes a specific interaction between the (stimulating) stakeholder and the system. Example: A user calls a functions, a developer implements an extension, an administrator installs or configures the system.
+* Source of the stimulus: Describes where the stimulus comes from. Examples: internal or external, user, operator, attacker, manager.
+* Environment: Describes the system's state at the time of arrival of the stimulus. This should list all preconditions that are necessary for comprehension of the scenario. Examples: Is the system under normal or maximal load? Is the data base available or down? Are any users online?
+* System artifact: Describes the part of the system is affected by the stimulus. Examples: The whole system, the data base, the web server.
+* System response: Describes the system's reaction to the stimulus as determined by the architecture. Examples: Is the function called by the user executed. How long does the developer need for implementation? Which parts of the system are affected by the installation/configuration?
+* Response measure: Describes how the response can be measured or evaluated. Examples: Downtime in hours, correctness yes/no, time for code change in person days, reaction time in seconds.
+
+*Motivation.*
+
+You need scenarios for the evaluation and review of architectures. They take the role of a “benchmark” and aid in measuring the architecture's achievement of its objectives regarding the non-functional requirements and quality attributes.
+
+*Form.*
+
+Tabular or free text. Explicitly highlight the scenario's elements (source, environment, artifact, response, measure). Alternatively, use similar notations as those suggested in [Runtime View].
+
+*Background Information.*
+
+There are relations between scenarios and the runtime view. Often you can use scenarios of the runtime view fully or as a basis for evaluation. Evaluation scenarios additionally contain response measures that are often not considered in the pure execution focus of runtime scenarios.
+
+h1. Technical Risks
+
+*Contents.*
+
+A list of identified technical risks, ordered by priority
+
+*Motivation.*
+
+“Risk management is project management for grown-ups” (Tim Lister, Atlantic Systems Guild.) This should be your motto for systematic detection and evaluation of technical risks in the architecture, which will be needed by project management as part of the overall risk analysis.
+
+*Form.*
+
+List of risks with probability of occurrence, amount of damage, options for risk avoidance or risk mitigation, ...
+
+h1. Glossary
+
+*Contents.*
+
+The most important terms of the software architecture in alphabetic order.
+
+*Motivation.*
+
+It should not be necessary to explain the usefulness of a glossary ...
+
+*Form.*
+
+A simple table with columns &lt;Term&gt; and &lt;Definition&gt;
+
+<table>
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<thead>
+<tr class="header">
+<th align="left">Glossary</th>
+<th align="left"></th>
+<th align="left"></th>
+<th align="left"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Term
+</td>
+<td align="left">Synonym
+</td>
+<td align="left">Description
+</td>
+<td align="left"></td>
+</tr>
+<tr class="even">
+<td align="left">Term
+</td>
+<td align="left">Synonym
+</td>
+<td align="left">Description
+</td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+
+h1. Literature and references
+
+<dl>
+<dt>Starke-2014</dt>
+<dd><p>Gernot Starke: Effektive Softwarearchitekturen - Ein praktischer Leitfaden. Carl Hanser Verlag, 6, Auflage 2014.</p></dd>
+<dt>Starke-Hruschka-2011</dt>
+<dd><p>Gernot Starke und Peter Hruschka: Softwarearchitektur kompakt. Springer Akademischer Verlag, 2. Auflage 2011.</p></dd>
+<dt>Zörner-2013</dt>
+<dd><p>Softwarearchitekturen dokumentieren und kommunizieren, Carl Hanser Verlag, 2012</p></dd>
+</dl>
+
+h1. Examples
+
+* "HTML Sanity Checker":http://aim42.github.io/htmlSanityCheck/hsc_arc42.html
+* "DocChess":http://www.dokchess.de/dokchess/arc42/ (german)
+* "Gradle":http://www.embarc.de/arc42-starschnitt-gradle/ (german)
+* "MaMa CRM":http://arc42.org:8090/display/arc42beispielmamacrm (german)
+* "Financial Data Migration":http://confluence.arc42.org/display/migrationEg/Financial+Data+Migration (german)
+
+h1. Acknowledgements and collaborations
+
+arc42 originally envisioned by "Dr. Peter Hruschka":http://b-agile.de and "Dr. Gernot Starke":http://gernotstarke.de.
+
+<dl>
+<dt>Sources</dt>
+<dd><p>We maintain arc42 in _asciidoc_ format at the moment, hosted in "GitHub under the aim42-Organisation":https://github.com/aim42/aim42.</p></dd>
+<dt>Issues</dt>
+<dd><p>We maintain a list of "open topics and bugs":https://github.com/arc42/arc42-template/issues.</p></dd>
+</dl>
+
+We are looking forward to your corrections and clarifications! Please fork the repository mentioned over this lines and send us a _pull request_!
+
+h2. Collaborators
+
+We are very thankful and acknowledge the support and help provided by all active and former collaborators, uncountable (anonymous) advisors, bug finders and users of this method.
+
+h3. Currently active
+
+* Gernot Starke
+* Stefan Zörner
+* Markus Schärtel
+* Ralf D. Müller
+* Peter Hruschka
+* Jürgen Krey
+
+h3. Former collaborators
+
+(in alphabetical order)
+
+* Anne Aloysius
+* Matthias Bohlen
+* Karl Eilebrecht
+* Manfred Ferken
+* Phillip Ghadir
+* Carsten Klein
+* Prof. Arne Koschel
+* Axel Scheithauer
+
+h1. Approved Practitioner for arc42
+
+(TODO)
+

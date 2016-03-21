@@ -1,0 +1,10 @@
+h1. About arc42
+
+arc42, the Template for documentation of software and system architecture.
+
+By Dr. Gernot Starke, Dr. Peter Hruschka and contributors.
+
+Template Revision: 6.5 EN (asciidoc-basiert), Juni 2014
+
+© We acknowledge that this document uses material from the arc 42 architecture template, "$":http://www.arc42.de. Created by Dr. Peter Hruschka &amp; Dr. Gernot Starke. For additional contributors see "$":http://arc42.de/sonstiges/contributors.html
+

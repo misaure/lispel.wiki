@@ -1,0 +1,11 @@
+h1. Literature and references
+
+<dl>
+<dt>Starke-2014</dt>
+<dd><p>Gernot Starke: Effektive Softwarearchitekturen - Ein praktischer Leitfaden. Carl Hanser Verlag, 6, Auflage 2014.</p></dd>
+<dt>Starke-Hruschka-2011</dt>
+<dd><p>Gernot Starke und Peter Hruschka: Softwarearchitektur kompakt. Springer Akademischer Verlag, 2. Auflage 2011.</p></dd>
+<dt>Zörner-2013</dt>
+<dd><p>Softwarearchitekturen dokumentieren und kommunizieren, Carl Hanser Verlag, 2012</p></dd>
+</dl>
+

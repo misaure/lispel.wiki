@@ -1,5 +1,4 @@
-Introduction and Goals
-======================
+h1. Introduction and Goals
 
 The introduction to the architecture documentation should list the
 driving forces that software architects must consider in their
@@ -8,8 +7,7 @@ requirements of the stakeholders, on the other hand the fulfillment of
 or compliance with required constraints, always in consideration of the
 architecture goals.
 
-Requirements Overview
----------------------
+h2. Requirements Overview
 
 Short description of the functional requirements. Digest (or abstract)
 of the requirements documents. Reference to complete requirements
@@ -20,13 +18,10 @@ documents (incl. version identification and location).
 A compact summary of the functional environment of the system. Answers
 the following questions (at least approximately):
 
--   What happens in the system’s environment?
-
--   Why should the system exist?
-
--   Why is the system valuable or important?
-
--   Which problems does the system solve?
+* What happens in the system’s environment?
+* Why should the system exist?
+* Why is the system valuable or important?
+* Which problems does the system solve?
 
 **Motivation.**
 
@@ -46,23 +41,16 @@ requirements documents.
 
 Short descriptions of the most important:
 
--   business processes
-
--   functional requirements
-
--   non-functional requirements and other constraints (the most
-    important ones must be covered as architecture goals or are listed
-    in the “Constraints” section), and/or
-
--   quantity structures
-
--   background information
+* business processes
+* functional requirements
+* non-functional requirements and other constraints (the most important ones must be covered as architecture goals or are listed in the “Constraints” section), and/or
+* quantity structures
+* background information
 
 Here you can reuse parts of the requirements documents – but keep these
 excerpts short and balance readability against avoidance of redundancy.
 
-Quality Goals
--------------
+h2. Quality Goals
 
 **Contents.**
 
@@ -109,8 +97,7 @@ The DIN/ISO 92000 Standard contains an extensive set of possible quality
 goals.Or use chapters 10 – 17 of the [VOLERE
 template](http://www.volere.co.uk) as a starting point . PH
 
-Stakeholders
-------------
+h2. Stakeholders
 
 **Contents.**
 
